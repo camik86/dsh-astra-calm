@@ -1,0 +1,48 @@
+{
+  "name": "@local/dsh-calm",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "默认开启的静态样式，减少 DSH 持续装饰动画的渲染开销；可在插件管理中关闭。",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "~3.20.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/camik86/dsh-calm.git"
+  },
+  "homepage": "https://github.com/camik86/dsh-calm#readme",
+  "bugs": {
+    "url": "https://github.com/camik86/dsh-calm/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "animation",
+    "performance",
+    "reduce-motion",
+    "css"
+  ]
+}
