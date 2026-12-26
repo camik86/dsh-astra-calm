@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-calm',
+  id: 'dsh-astra-calm',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -56,7 +56,7 @@ window.__ModuleLoader__.load({
           zh: { title: '减少装饰动画', help: '暂停主题光晕漂移、侧栏状态呼吸光、侧栏流式闪烁和标签栏边缘渐隐；保留运行转圈。关闭此项即可恢复全部动画。', on: '已开启', off: '已关闭' },
         }
         const disposers = Object.entries(dictionaries).map(([locale, dict]) => ctx.locale.register('dshCalm', locale, dict))
-        const slotDisposer = ctx.slots.inject('plugins.bundle.config', () => ctx.slots.register({ name: 'plugins.bundle.config', key: '@local/dsh-calm', locale: 'dshCalm' }, ({ view, t }) => view === 'page' ? h(Setting, { t }) : null))
+        const slotDisposer = ctx.slots.inject('plugins.bundle.config', () => ctx.slots.register({ name: 'plugins.bundle.config', key: 'dsh-astra-calm', locale: 'dshCalm' }, ({ view, t }) => view === 'page' ? h(Setting, { t }) : null))
         sync()
         return () => {
           for (const dispose of disposers) dispose()

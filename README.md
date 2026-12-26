@@ -1,8 +1,9 @@
-# 平静 · dsh-calm
+# 平静 · dsh-astra-calm
 
 通过可撤销的静态样式减少 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 中持续播放的装饰动画，降低渲染器与 GPU 的无效工作。**默认开启**。
 
 > 社区插件，不是 DeepSeek 官方产品。它只覆盖样式，不修改 DSH 核心文件或其它插件文件。
+> 从 v0.2.0 起本项目改名为 `dsh-astra-calm`（原名 `dsh-calm`）。
 
 ## 静态化内容
 
@@ -14,16 +15,16 @@
 ## 安装与关闭
 
 ```text
-plugin_manager install_bundle github:camik86/dsh-calm
+plugin_manager install_bundle github:camik86/dsh-astra-calm
 ```
 
 或：
 
 ```bash
-dsh plugin --profile desktop add github:camik86/dsh-calm
+dsh plugin --profile desktop add github:camik86/dsh-astra-calm
 ```
 
-在**插件管理 → 平静 → 减少装饰动画**（或插件管理里进入 `@local/dsh-calm` 的配置）关闭开关即可立即移除覆盖，恢复原动画；停用或卸载插件也会恢复。
+在**插件管理 → 平静 → 减少装饰动画**（或插件管理里进入 `dsh-astra-calm` 的配置）关闭开关即可立即移除覆盖，恢复原动画；停用或卸载插件也会恢复。
 
 ## 兼容性与边界
 
