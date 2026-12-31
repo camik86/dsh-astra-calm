@@ -1,6 +1,6 @@
 {
   "name": "dsh-astra-calm",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "type": "module",
   "description": "默认开启的静态样式，减少 DSH 持续装饰动画的渲染开销；可在插件管理中关闭。",
   "engines": {
@@ -12,7 +12,8 @@
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
-    "./cordis.patch.yml": "./cordis.patch.yml"
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
   },
   "dsh": {
     "bundle": {
