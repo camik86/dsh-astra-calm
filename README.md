@@ -1,4 +1,4 @@
-# 平静 · dsh-astra-calm
+# 减少装饰动画 · dsh-astra-calm
 
 通过可撤销的静态样式减少 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 中持续播放的装饰动画，降低渲染器与 GPU 的无效工作。**默认开启**。
 
