@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reduce decorative animation",
+    "description": "Static styling that stops continuously playing decorative motion in the DSH Web client (theme glow drift, sidebar status pulse, tab fade) while keeping running-status indicators. On by default; reversible in plugin settings."
+  }
+}
